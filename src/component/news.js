@@ -3,7 +3,7 @@ import Newsitem from "./newsitem";
 import PropTypes from "prop-types";
 import InfiniteScroll from "react-infinite-scroll-component";
 
-const news = (props) => {
+const News = (props) => {
   const [articles, setArticles] = useState([]);
   const [page, setPage] = useState(1);
   const [totalResults, setTotalResults] = useState(0);
@@ -73,14 +73,14 @@ const news = (props) => {
   );
 };
 
-news.defaultProps = {
+News.defaultProps = {
   country: "us",
   pageSize: 20,
   category: "general",
 };
-news.propTypes = {
+News.propTypes = {
   country: PropTypes.string,
   pageSize: PropTypes.number,
   category: PropTypes.string,
 };
-export default news;
+export default News;
